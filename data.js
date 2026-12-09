@@ -34,12 +34,12 @@ const PORTFOLIO = {
     }
   ],
   experience: [
-       {
+     {
       period: "2021-2022",
       title: "Wakil Ketua MPK",
       place: "MPK - OSIS SMKS TIARA AKSARA",
     },
-      {
+     {
       period: "2022-2023",
       title: "Sekbid Keagamaan",
       place: "MPK - OSIS SMK TIARA AKSARA",
@@ -49,7 +49,7 @@ const PORTFOLIO = {
       title: "Desain Media Sosial",
       place: "PT MULTI TEKNO ITKONTAMA - SMKS TIARA AKSARA",
     },
-       {
+    {
       period: "2025",
       title: "Anggota HMPS Informatika",
       place: "HIMPUNAN MAHASISWA PROGRAM STUDI (HMPS) INFORMATIKA",
